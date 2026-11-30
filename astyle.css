@@ -414,6 +414,29 @@ em::after {
     text-underline-offset: 0.25em;
 }
 
+.project-responsibilities {
+    margin-bottom: 2rem;
+}
+
+.ownership-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.ownership-grid > li {
+    min-width: 0;
+    line-height: 1.6;
+}
+
+.ownership-grid > li::before {
+    content: none;
+}
+
+.project-responsibilities h4,
 .case-study h4 {
     margin: 0 0 1.25rem;
     font-size: 0.85em;
@@ -426,6 +449,7 @@ em::after {
     gap: 1.5rem;
 }
 
+.ownership-grid h5,
 .case-study-grid h5 {
     margin: 0 0 0.75rem;
     font-size: 0.7em;
@@ -433,6 +457,7 @@ em::after {
     line-height: 1.5;
 }
 
+.ownership-grid p,
 .case-study-grid p {
     margin: 0;
     font-size: 0.75em;
@@ -541,6 +566,7 @@ em::after {
         margin: 0;
     }
 
+    .ownership-grid,
     .case-study-grid {
         grid-template-columns: minmax(0, 1fr);
     }
@@ -616,6 +642,9 @@ em::after {
     }
 
     .project-ownership,
+    .project-responsibilities h4,
+    .ownership-grid h5,
+    .ownership-grid p,
     .case-study h4,
     .case-study-grid h5,
     .case-study-grid p {
