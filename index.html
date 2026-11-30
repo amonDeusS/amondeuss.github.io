@@ -4,13 +4,13 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-B35WG3NKV5"></script>
-        <meta property="title" content="amonDeusS - Official Page" />
-        <meta name="description" content="amondeuss, AMONDEUSS">
+        <meta property="og:title" content="amondeuss | Software Development &amp; Cybersecurity">
+        <meta name="description" content="Software development and cybersecurity projects by amondeuss. Explore KomşuKomşu, a released mobile product, and work in backend systems and application security.">
         <meta name="keywords" content="amondeuss, AMONDEUSS">
         
-        <title>amonDeusS - Official Page</title>
+        <title>amondeuss | Software Development &amp; Cybersecurity</title>
         <link rel="stylesheet" href="style.css">
-        <link rel="stylesheet" href="astyle.css?v=projects-1">
+        <link rel="stylesheet" href="astyle.css?v=portfolio-2">
     </head>
     <body class="portfolio-page">
         <div class="bezel">
@@ -29,17 +29,20 @@
                     <a href="#projects">Projects</a>
                     <a href="/index3.html">Contact</a>
                     <a href="https://github.com/amonDeusS">GitHub</a>
+                    <a href="https://www.linkedin.com/in/azad-kılıç-35a738201/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)">LinkedIn <span aria-hidden="true">↗</span></a>
                 </nav>
 
                 <header class="portfolio-intro">
-                    <h1>Hello and welcome</h1>
-                    <p>I build mobile apps, web experiences, and security tools. Explore a selection of my projects below.</p>
+                    <h1>amondeuss</h1>
+                    <p class="intro-role">Software developer focused on cybersecurity.</p>
+                    <p class="intro-summary">I build mobile products and backend systems, with an emphasis on application security, access control, and reliable production operations.</p>
+                    <p class="intro-focus">Mobile development <span aria-hidden="true">/</span> Backend engineering <span aria-hidden="true">/</span> Application security</p>
                 </header>
 
                 <section id="projects" class="projects" aria-labelledby="projects-heading">
                     <h2 id="projects-heading">Projects</h2>
                     <div class="project-list">
-                        <article class="project-row" aria-labelledby="komsukomsu-title">
+                        <article class="project-row project-featured" aria-labelledby="komsukomsu-title">
                             <div class="project-illustration">
                                 <svg viewBox="0 0 128 128" width="96" height="96" aria-hidden="true" focusable="false">
                                     <path d="M8 43 28 25 48 43M14 40v39h28V40M24 79V62h10v17" />
@@ -50,11 +53,52 @@
                                 </svg>
                             </div>
                             <div class="project-details">
+                                <p class="project-eyebrow">Main project</p>
                                 <h3 id="komsukomsu-title" class="project-title">KomşuKomşu</h3>
                                 <p class="project-description">A hyperlocal marketplace for renting items and finding services nearby.</p>
-                                <p class="project-technologies">Flutter <span aria-hidden="true">·</span> Go <span aria-hidden="true">·</span> PostgreSQL</p>
+                                <p class="project-ownership">I own the architecture and take responsibility for engineering, store releases, and production operations.</p>
+                                <p class="project-technologies">Flutter <span aria-hidden="true">·</span> Go <span aria-hidden="true">·</span> PostgreSQL / PostGIS <span aria-hidden="true">·</span> React</p>
                             </div>
-                            <a class="project-link" href="https://komsukomsu.tech" target="_blank" rel="noopener noreferrer" aria-label="Visit KomşuKomşu website (opens in a new tab)">Visit website <span aria-hidden="true">↗</span></a>
+                            <div class="featured-story">
+                                <dl class="project-facts">
+                                    <div>
+                                        <dt>Development</dt>
+                                        <dd>3 years</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Public launch</dt>
+                                        <dd><time datetime="2026-06">June 2026</time></dd>
+                                    </div>
+                                    <div>
+                                        <dt>Responsibility</dt>
+                                        <dd>Architecture &amp; releases</dd>
+                                    </div>
+                                </dl>
+
+                                <div class="project-actions" aria-label="KomşuKomşu links">
+                                    <a class="project-link" href="https://play.google.com/store/apps/details?id=com.komsukomsu.app" target="_blank" rel="noopener noreferrer" aria-label="KomşuKomşu on Google Play (opens in a new tab)">Google Play <span aria-hidden="true">↗</span></a>
+                                    <a class="project-link" href="https://apps.apple.com/tr/app/kom%C5%9Fukom%C5%9Fu/id6802649301" target="_blank" rel="noopener noreferrer" aria-label="KomşuKomşu on the App Store (opens in a new tab)">App Store <span aria-hidden="true">↗</span></a>
+                                    <a class="project-site-link" href="https://komsukomsu.tech" target="_blank" rel="noopener noreferrer" aria-label="Visit KomşuKomşu website (opens in a new tab)">Product website <span aria-hidden="true">↗</span></a>
+                                </div>
+
+                                <section class="case-study" aria-labelledby="komsukomsu-case-heading">
+                                    <h4 id="komsukomsu-case-heading">From a neighborhood problem to a released product</h4>
+                                    <div class="case-study-grid">
+                                        <section aria-labelledby="komsukomsu-problem-heading">
+                                            <h5 id="komsukomsu-problem-heading">01 / Problem</h5>
+                                            <p>Neighbors need occasional access to items and local services, but discovery, trust, and the steps from request to handover are scattered. I set out to bring these interactions into one product.</p>
+                                        </section>
+                                        <section aria-labelledby="komsukomsu-decisions-heading">
+                                            <h5 id="komsukomsu-decisions-heading">02 / Technical decisions</h5>
+                                            <p>I chose Flutter for the mobile app, a Go API and PostgreSQL/PostGIS for local discovery, and a React admin panel. Authorization, location privacy, and explicit request states are handled at the API and data layers.</p>
+                                        </section>
+                                        <section aria-labelledby="komsukomsu-outcome-heading">
+                                            <h5 id="komsukomsu-outcome-heading">03 / Outcome</h5>
+                                            <p>After three years of development, KomşuKomşu opened to the public in June 2026. It is available on Android and iOS, and I continue to maintain releases and production operations.</p>
+                                        </section>
+                                    </div>
+                                </section>
+                            </div>
                         </article>
 
                         <article class="project-row" aria-labelledby="sherlock-title">
